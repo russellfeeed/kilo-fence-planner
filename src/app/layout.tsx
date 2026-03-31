@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "Fence Run Designer",
+  description: "Elite Slatted PSE Panels & Gates — Front Elevation Planner",
 };
 
 export default function RootLayout({
